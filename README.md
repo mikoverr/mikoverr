@@ -1,16 +1,20 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:202020&height=64&text=Hi%20there!&fontSize=32&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hi there!" />
+</p>
 
-<!--
-**mikoverr/mikoverr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- About Me -->
+## About Me
 
-Here are some ideas to get you started:
+**Nickname**: `mikoverr`\
+**Website**: [mikoverr.ru](https://mikoverr.github.io)\
+**Email**: [mikoverr@outlook.com](mailto:mikoverr@outlook.com) *(only business)*\
+**Social Links**: [Telegram](https://t.me/mikoverrs) · [Twitch](https://twitch.tv/mikoverr) · [Steam](https://steamcommunity.com/id/mikoverr)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- My Stack -->
+## My Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,git,docker,postgres,nodejs,kotlin,qt,ts,vue,react,figma,js&theme=dark" alt="My Stack" />
+  </a>
+</p>
